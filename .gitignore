@@ -1,0 +1,26 @@
+# Build output
+_build/
+*.install
+
+# OPAM / Merlin
+_opam/
+.merlin
+*.merlin
+
+# OCaml compilation artefacts
+*.annot
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.o
+*.a
+*.byte
+*.native
+
+# Editor and OS noise
+.idea/
+.vscode/
+.DS_Store

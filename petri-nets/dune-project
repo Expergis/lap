@@ -1,0 +1,25 @@
+(lang dune 3.16)
+
+(name petrinets)
+
+(generate_opam_files true)
+
+(source
+ (github Expergis/lap))
+
+(authors "Marcio F. G. Paiva" "Sara P. Martins")
+
+(maintainers "Marcio F. G. Paiva <marcio.f.g.paiva@gmail.com>")
+
+(license MIT)
+
+(package
+ (name petrinets)
+ (synopsis "Petri nets in OCaml")
+ (description
+  "A functional Petri-net library with places, weighted arcs, capacities, transition firing and case studies.")
+ (depends
+  ocaml
+  (ounit2 :with-test))
+ (tags
+  (petri-nets ocaml)))
